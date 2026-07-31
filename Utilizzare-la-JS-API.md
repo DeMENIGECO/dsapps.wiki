@@ -57,12 +57,6 @@ Puoi trovare:
 - eventuali valori restituiti;
 - esempi di utilizzo.
 
-Consulta la documentazione della categoria che ti interessa:
-
-- **[API App](Di-app)**
-- **[API CSS](Di-css)**
-- **[API Auth](Di-auth)**
-
 ---
 
 ## 🔄 Utilizzare più moduli
