@@ -56,21 +56,18 @@ Qualcosa non funziona?
 
 ## 💻 DomePrograms JS API
 
-La **DomePrograms JS API** permette agli sviluppatori di
-interagire con DomePrograms tramite JavaScript.
+La **DomePrograms JS API** permette di utilizzare le funzionalità
+messe a disposizione da DomePrograms all'interno di JavaScript.
 
 ### 📚 Guide
 
-- **[Introduzione alla JS API](JS-API/Introduzione)**
-- **[Installazione e configurazione](JS-API/Installazione)**
-- **[Autenticazione](JS-API/Autenticazione)**
-- **[Utilizzare la JS API](JS-API/Utilizzo)**
-- **[Gestire i programmi](JS-API/Programmi)**
-- **[Gestire le recensioni](JS-API/Recensioni)**
+- **[Introduzione alla JS API](Introduzione-alla-JS-API)**
+- **[Installazione e configurazione](Installazione-e-configurazione-JS-API)**
+- **[Utilizzare la JS API](Utilizzare-la-JS-API)**
 
 ### 📖 Riferimento
 
-- **[API Reference](JS-API/API-Reference)**
+- **[API Reference](DomePrograms-JS-API-Reference)**
 
 ---
 
@@ -87,9 +84,6 @@ interagire con DomePrograms tramite JavaScript.
 
 **Ho un problema durante la pubblicazione**  
 → [Risoluzione dei problemi nella pubblicazione](Problemi-pubblicazione)
-
-**Voglio utilizzare la JS API**  
-→ [Introduzione alla JS API](JS-API/Introduzione)
 
 ---
 
