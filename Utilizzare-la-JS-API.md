@@ -12,11 +12,7 @@ utilizzare una funzione può cambiare in base al modulo.
 
 Per prima cosa, individua il modulo che vuoi utilizzare.
 
-I moduli sono organizzati in categorie, ad esempio:
-
-- **[API App](Di-app)**
-- **[API CSS](Di-css)**
-- **[API Auth](Di-auth)**
+I moduli sono organizzati in categorie.
 
 Consulta la documentazione della categoria per trovare il modulo
 che ti interessa.
