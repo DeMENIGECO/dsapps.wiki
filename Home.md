@@ -37,7 +37,7 @@ Hai creato un programma e vuoi pubblicarlo su DomePrograms?
 - **[Aggiornare un programma pubblicato](Aggiornare-un-programma-pubblicato)**  
   Come pubblicare una nuova versione del tuo programma.
 
-- **[Gestire le informazioni del programma](Gestire-informazioni-programma)**  
+- **[Gestire le informazioni del programma](Gestire-le-informazioni-del-programma)**  
   Come gestire nome, descrizione, immagini e altre informazioni
   del programma.
 
@@ -47,10 +47,10 @@ Hai creato un programma e vuoi pubblicarlo su DomePrograms?
 
 Qualcosa non funziona?
 
-- **[Risoluzione dei problemi nella pubblicazione](Problemi-pubblicazione)**
-- **[Il programma non viene visualizzato](Programma-non-visualizzato)**
-- **[Problemi con le versioni](Problemi-versioni)**
-- **[Problemi con i file del programma](Problemi-file-programma)**
+- **[Risoluzione dei problemi nella pubblicazione](Risoluzione-dei-problemi-nella-pubblicazione)**
+- **[Il programma non viene visualizzato](Il-programma-non-viene-visualizzato)**
+- **[Problemi con le versioni](Problemi-con-le-versioni)**
+- **[Problemi con i file del programma](Problemi-con-i-file-del-programma)**
 
 ---
 
@@ -62,7 +62,7 @@ messe a disposizione da DomePrograms all'interno di JavaScript.
 ### 📚 Guide
 
 - **[Introduzione alla JS API](Introduzione-alla-JS-API)**
-- **[Installazione e configurazione](Installazione-e-configurazione-JS-API)**
+- **[Installazione e configurazione](Installazione-e-configurazione-della-JS-API)**
 - **[Utilizzare la JS API](Utilizzare-la-JS-API)**
 
 ### 📖 Riferimento
@@ -83,7 +83,7 @@ messe a disposizione da DomePrograms all'interno di JavaScript.
 → [Recensire un programma](Recensire-un-programma)
 
 **Ho un problema durante la pubblicazione**  
-→ [Risoluzione dei problemi nella pubblicazione](Problemi-pubblicazione)
+→ [Risoluzione dei problemi nella pubblicazione](Risoluzione-dei-problemi-nella-pubblicazione)
 
 ---
 
