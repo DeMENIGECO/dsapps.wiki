@@ -14,7 +14,7 @@ Per pubblicare un'app è necessario:
   per sapere quali informazioni devono essere fornite.
 
 - 📝 **Compilare tutti i campi richiesti** nel template
-  **"Pubblica un'app"**.
+  **"Publish App"**.
 
 - 📦 **Avere una compilazione completa dell'app** pronta per
   essere distribuita.
