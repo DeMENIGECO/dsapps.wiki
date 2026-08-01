@@ -55,7 +55,7 @@ messe a disposizione da DomePrograms all'interno di JavaScript.
 - **[Installazione e configurazione](Installazione-e-configurazione-della-JS-API)**
 - **[Utilizzare la JS API](Utilizzare-la-JS-API)**
 
-### 📖 Riferimento
+##### 📖 Riferimento
 
 - **[API Reference](DomePrograms-JS-API-Reference)**
 
