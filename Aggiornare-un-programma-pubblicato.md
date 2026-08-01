@@ -12,11 +12,11 @@ Apri la sezione **Issues** del repository GitHub di DomePrograms.
 
 ---
 
-## 2. Usa il template "Pubblica un'app"
+## 2. Usa il template "Publish App"
 
 Crea una nuova Issue utilizzando il template:
 
-> **Pubblica un'app**
+> **Publish App**
 
 ---
 
